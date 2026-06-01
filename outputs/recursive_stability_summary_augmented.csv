@@ -1,0 +1,6 @@
+model,all_roots_outside_unit_circle
+A_neer_monthly_lag1,True
+A_neer_monthly_lag2,True
+A_neer_monthly_lag3,True
+O2_neer_oil_transport_fx_lag2,True
+O3_neer_fx_oil_lag2,True

@@ -1,0 +1,2 @@
+sample_raw_start,sample_raw_end,raw_nobs,expected_raw_nobs,raw_check_passed,model_baseline_vars,dropped_or_unused,first_model_obs_after_diff,last_model_obs_after_diff,model_nobs_after_diff
+2002-M01,2025-M12,288,288,True,"gip_yoy, doil, dneer, dtcpi, inf",Loaded from clean_vietnam_recursive.csv,2002-M02,2025-M12,287

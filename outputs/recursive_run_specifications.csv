@@ -1,0 +1,6 @@
+model,variables_order,lag,freq,oil_var,fx_var,transport_var,headline_var,nobs,aic,bic,hqic
+A_neer_monthly_lag1,gip_yoy -> doil -> dneer -> dtcpi -> inf,1,monthly,doil,dneer,dtcpi,inf,286,5.929697075172602,7.3358477716417765,6.493324368032891
+A_neer_monthly_lag2,gip_yoy -> doil -> dneer -> dtcpi -> inf,2,monthly,doil,dneer,dtcpi,inf,285,5.81287777223047,7.543004226041935,6.506442414247926
+A_neer_monthly_lag3,gip_yoy -> doil -> dneer -> dtcpi -> inf,3,monthly,doil,dneer,dtcpi,inf,284,5.803531753465533,7.85929188764086,6.627727784911263
+O2_neer_oil_transport_fx_lag2,gip_yoy -> doil -> dtcpi -> dneer -> inf,2,monthly,doil,dneer,dtcpi,inf,285,5.812877772230471,7.543004226041937,6.5064424142479265
+O3_neer_fx_oil_lag2,gip_yoy -> dneer -> doil -> dtcpi -> inf,2,monthly,doil,dneer,dtcpi,inf,285,5.81287777223047,7.543004226041935,6.506442414247926

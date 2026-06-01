@@ -1,0 +1,7 @@
+model,irftype,scale,step,impulse,response,estimate,ci_lower_95,ci_upper_95,p_boot,n_boot_ok,shock_interpretation
+A_neer_monthly_lag2,csirf,normalized_1pp,24,doil,dtcpi,0.19158397630383434,0.13768110683671905,0.2393531815314094,0.0,500,oil_increase_1pp
+A_neer_monthly_lag2,csirf,normalized_1pp,24,doil,inf,0.06105301586895901,0.026411303951313102,0.0981062661054977,0.0,500,oil_increase_1pp
+A_neer_monthly_lag2,csirf,normalized_1pp,24,dneer,dtcpi,-0.5305453973929843,-0.9592326258514907,-0.1290942859222956,0.012,500,fx_appreciation_1pp
+A_neer_monthly_lag2,csirf,normalized_1pp,24,dneer,inf,-0.5391126747170656,-0.8439495087491661,-0.23977124194824184,0.0,500,fx_appreciation_1pp
+A_neer_monthly_lag2,csirf,normalized_1pp,24,dneer,dtcpi,0.5305453973929843,0.1290942859222956,0.9592326258514907,0.012,500,vnd_depreciation_1pp
+A_neer_monthly_lag2,csirf,normalized_1pp,24,dneer,inf,0.5391126747170656,0.23977124194824184,0.8439495087491661,0.0,500,vnd_depreciation_1pp

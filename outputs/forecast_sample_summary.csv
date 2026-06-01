@@ -1,0 +1,2 @@
+spec,raw_sample_start,raw_sample_end,raw_observations,complete_case_observations,complete_case_start,complete_case_end,test_start,train_observations_before_feature_lags,test_observations_before_feature_lags
+NEER_monthly,2002-01,2025-12,288,287,2002-02,2025-12,2022-01,239,48

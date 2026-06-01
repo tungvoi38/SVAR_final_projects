@@ -1,0 +1,15 @@
+name: vietnam-svar
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - statsmodels
+  - openpyxl
+  - jupyter
+  - notebook
+  - ipykernel
+  - pip
